@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Visualizer - Proyect</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <div class="card">
+        
+        <div class="header">
+            <h1 class="title">AUDIO VIZ</h1>
+            <div class="status-badge">
+                <span class="status-dot" id="statusDot"></span>
+                <span id="statusText">Listo</span>
+            </div>
+        </div>
+
+        <canvas id="vizCanvas"></canvas>
+
+        <div class="metrics">
+            <div class="metric-card">
+                <div class="metric-label">Volumen</div>
+                <div class="metric-value" id="mVolume">0%</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-label">Frecuencia Pico</div>
+                <div class="metric-value" id="mPeak">— Hz</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-label">Barras</div>
+                <div class="metric-value" id="mBars">0</div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <div class="mode-buttons">
+                <button class="btn active" data-mode="bars">Barras</button>
+                <button class="btn" data-mode="wave">Onda</button>
+                <button class="btn" data-mode="circle">Circular</button>
+                <button class="btn" data-mode="particles">Partículas</button>
+            </div>
+            
+            <button class="btn-main" id="startBtn">▶ Iniciar micrófono</button>
+        </div>
+
+    </div> <script src="script.js"></script>
+</body>
+</html>
